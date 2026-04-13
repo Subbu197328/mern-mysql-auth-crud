@@ -114,23 +114,32 @@ mysql -u root -p < database.sql
 
 ### 🔐 Login Page
 
-![Login](./screenshots/login.png)
+![Login]<img width="1920" height="1080" alt="Screenshot (139)" src="https://github.com/user-attachments/assets/6cefa438-3328-4220-89af-2df4ea806d7f" />
+
 
 ### 📝 Register Page
 
-![Register](./screenshots/register.png)
+![Register] <img width="1920" height="1080" alt="Screenshot (141)" src="https://github.com/user-attachments/assets/9d78be0c-0ddf-4f19-ae38-99be2973aeec" />
+
 
 ### 📊 Dashboard
 
-![Dashboard](./screenshots/dashboard.png)
+![Dashboard]<img width="1920" height="1080" alt="Screenshot (142)" src="https://github.com/user-attachments/assets/a944c682-8129-4857-a041-da728149dbab" />
+
+
 
 ### 📦 CRUD Operations
 
-![CRUD](./screenshots/crud.png)
+![CRUD] -Add = <img width="1920" height="1080" alt="Screenshot (144)" src="https://github.com/user-attachments/assets/aa27d5c3-3f2a-4dcf-b708-79c20b51e41e" />
+        -Read = <img width="1920" height="1080" alt="Screenshot (145)" src="https://github.com/user-attachments/assets/260c2547-0856-428e-8bde-72cec6cac204" />
+        -Update = <img width="1920" height="1080" alt="Screenshot (146)" src="https://github.com/user-attachments/assets/758a5e82-4077-4670-942e-469126b827d3" />
+        -Delete = <img width="1920" height="1080" alt="Screenshot (147)" src="https://github.com/user-attachments/assets/5cdb58b0-b187-4e15-8431-4d9ce8a7b77a" />
+
 
 ### 🗄️ MySQL Database
 
-![Database](./screenshots/mysql.png)
+![Database]<img width="1920" height="1080" alt="Screenshot (148)" src="https://github.com/user-attachments/assets/e3f3c437-e9ee-4ce9-9e95-22dccfa74da7" />
+
 
 ---
 
